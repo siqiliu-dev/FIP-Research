@@ -1,0 +1,23 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\begin{document}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,
+ box/.style={draw,align=center,inner sep=3pt,minimum height=0.75cm},
+ branch/.style={box,text width=5.7cm},
+ leaf/.style={box,text width=3.02cm},
+ edgepath/.style={->,>=stealth,thin}]
+\node[box,text width=6.3cm] (root) at (0,0) {Eligible stocks ranked by \(PRET\)};
+\node[branch] (w) at (-3.62,-1.28) {Winners (highest 20\%)};
+\node[branch] (l) at (3.62,-1.28) {Losers (lowest 20\%)};
+\node[leaf] (wm) at (-5.36,-2.98) {\textbf{MOM}\\All winners\\Long 20\%};
+\node[leaf] (wf) at (-1.88,-2.98) {\textbf{FIP}\\Lowest 20\% by \(ID\)\\Long 4\%};
+\node[leaf] (lm) at (1.88,-2.98) {\textbf{MOM}\\All losers\\Short 20\%};
+\node[leaf] (lf) at (5.36,-2.98) {\textbf{FIP}\\Lowest 20\% by \(ID\)\\Short 4\%};
+\foreach \parent/\child in {root/w,root/l,w/wm,w/wf,l/lm,l/lf}
+  \draw[edgepath] (\parent.south) -- ++(0,-0.25) -| (\child.north);
+\end{tikzpicture}
+\end{center}
+\end{document}

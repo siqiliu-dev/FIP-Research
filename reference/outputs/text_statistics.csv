@@ -1,0 +1,31 @@
+Paper statistic,Value
+2.1 Eligible mean,3336.75
+2.1 Eligible min,2300
+2.1 Eligible max,5141
+3.1 Cohorts,966
+5.2 Short contribution share (%),96.76548735653921
+5.3 Scaling gain t,1.0840481885466746
+5.3 Hedge gain t,3.112458382879491
+5.3 Long hedge months,167
+5.3 Raw worst month,2009-04
+5.3 Managed worst month,2023-01
+5.4 Standalone alpha p,0.08285278994557868
+5.4 Managed FIP momentum loading,0.6738559051732322
+5.4 Managed MOM momentum loading,0.6678102893901154
+5.4 Loading difference t,0.09667646723565926
+5.4 Years ahead,14
+5.4 FIP 2009 (%),-14.459673354416406
+5.4 MOM 2009 (%),-28.241443719272606
+6.1 In-sample 11M minus 12M t,3.72248864522664
+6.1 Drift 11M (%),7.904365711387321
+6.1 Drift 12M (%),7.9495774337600995
+6.2 VW drawdown magnitude (%),18.542622988895697
+6.2 Median maximum weight (%),24.85148388526878
+6.2 Largest weight (%),79.10346696982845
+6.4 Large spread t,2.257914516386712
+6.4 Large alpha (pp),1.8450200011919204
+6.4 Large alpha t,1.604336641625183
+7 Annual stock volume (%),658.7085444138786
+7 Annual hedge volume (%),50.493341249584134
+7 Average short exposure (%),83.7008577293943
+7 Break-even annual borrow fee (%),10.005917909032792
